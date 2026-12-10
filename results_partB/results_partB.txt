@@ -1,0 +1,18 @@
+Target overlaps the bar in frames 104-141
+LK frame 0: 74 points, box (56, 216, 48, 48), gt (np.int64(56), np.int64(216), np.int64(48), np.int64(48)) x-range 59-101
+LK frame 50: 74 points, box (177, 299, 48, 48), gt (np.int64(174), np.int64(296), np.int64(54), np.int64(54)) x-range 177-224
+LK frame 100: 74 points, box (297, 152, 48, 48), gt (np.int64(291), np.int64(146), np.int64(60), np.int64(60)) x-range 294-347
+LK frame 104: 74 points, box (308, 144, 48, 48), gt (np.int64(301), np.int64(137), np.int64(61), np.int64(61)) x-range 305-356
+LK frame 110: 74 points, box (322, 133, 48, 48), gt (np.int64(315), np.int64(126), np.int64(61), np.int64(61)) x-range 318-363
+LK frame 120: 74 points, box (337, 126, 48, 48), gt (np.int64(338), np.int64(119), np.int64(62), np.int64(62)) x-range 341-366
+LK frame 142: 74 points, box (339, 133, 48, 48), gt (np.int64(390), np.int64(149), np.int64(65), np.int64(65)) x-range 355-366
+LK frame 150: 74 points, box (339, 133, 48, 48), gt (np.int64(409), np.int64(173), np.int64(66), np.int64(66)) x-range 355-366
+LK frame 199: 74 points, box (339, 133, 48, 48), gt (np.int64(524), np.int64(294), np.int64(72), np.int64(72)) x-range 355-366
+
+Tracker | success rate (IoU>0.5) | mean IoU | FPS | mean IoU before bar | mean IoU after bar | box size at 103 / 199
+LK | 61.0% | 0.489 | 1137.7 | 0.795 | 0.000 | 48x48 / 48x48
+MIL | 54.0% | 0.389 | 22.3 | 0.601 | 0.000 | 48x48 / 48x48
+KCF | 56.0% | 0.409 | 432.7 | 0.739 | 0.000 | 48x48 / 1x1
+CSRT | 94.0% | 0.747 | 48.2 | 0.814 | 0.719 | 61x61 / 66x66
+
+Bonus scale-aware LK: success 61.5%, mean IoU 0.610, before bar 0.981 (plain 0.795), after bar 0.000, box at frame 103: 60.2 (gt 60), final box 49.3

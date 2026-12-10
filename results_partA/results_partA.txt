@@ -1,0 +1,20 @@
+A1 K=3: our SSE=126617647.4  cv2 SSE=126617646.9  difference=0.0000%  iterations=20
+A1 K=5: our SSE=49962771.8  cv2 SSE=49962771.7  difference=0.0000%  iterations=67
+A2 K=2: SSE=264700996.9 iterations=23 centres(RGB)=[[204, 137, 90], [116, 39, 16]]
+A2 K=3: SSE=126617647.4 iterations=20 centres(RGB)=[[58, 14, 6], [222, 170, 127], [174, 80, 39]]
+A2 K=5: SSE=49962771.8 iterations=67 centres(RGB)=[[50, 12, 5], [212, 147, 94], [157, 51, 20], [183, 102, 53], [241, 213, 187]]
+A2 K=8: SSE=26060289.8 iterations=39 centres(RGB)=[[188, 106, 56], [40, 10, 5], [160, 78, 37], [106, 26, 10], [225, 178, 138], [249, 231, 214], [169, 46, 16], [208, 139, 83]]
+A3 K=1: SSE=606860923.3 iterations=2
+A3 K=2: SSE=264700996.9 iterations=23
+A3 K=3: SSE=126617647.4 iterations=20
+A3 K=4: SSE=68129510.0 iterations=27
+A3 K=5: SSE=49962771.8 iterations=67
+A3 K=6: SSE=41167284.0 iterations=35
+A3 K=7: SSE=31001223.5 iterations=41
+A3 K=8: SSE=26060289.8 iterations=39
+A3 K=9: SSE=23376557.2 iterations=73
+A3 K=10: SSE=20714736.5 iterations=51
+A4 seed=1: SSE=49962771.8 iterations=27 centres=[[183, 102, 53], [50, 12, 5], [212, 147, 94], [241, 213, 187], [157, 51, 20]]
+A4 seed=2: SSE=49962771.8 iterations=62 centres=[[212, 147, 94], [50, 12, 5], [241, 213, 187], [157, 51, 20], [183, 102, 53]]
+A4 seed=3: SSE=49962771.8 iterations=67 centres=[[183, 102, 53], [241, 213, 187], [50, 12, 5], [212, 147, 94], [157, 51, 20]]
+A5 colour only: SSE=49962771.8 it=67; colour+position: SSE=384070302.4 it=26 centres=[[71, 15, 6, 110, 197], [147, 60, 26, 51, 74], [166, 73, 36, 206, 177], [210, 143, 93, 173, 56], [214, 160, 120, 40, 181]]
